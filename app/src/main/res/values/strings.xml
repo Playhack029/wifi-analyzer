@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi Analyzer</string>
+    <string name="nav_connection">Koneksi</string>
+    <string name="nav_nearby">Sekitar</string>
+    <string name="nav_channels">Kanal</string>
+    <string name="nav_guide">Panduan</string>
+
+    <string name="band_all">Semua</string>
+    <string name="band_24">2.4 GHz</string>
+    <string name="band_5">5 GHz</string>
+    <string name="band_6">6 GHz</string>
+
+    <string name="btn_grant_permission">Izinkan Akses</string>
+    <string name="btn_scan_now">Pindai Ulang</string>
+    <string name="btn_ping_router">Tes Ping Router</string>
+    <string name="btn_open_location">Buka Setelan Lokasi</string>
+    <string name="btn_open_wifi">Buka Setelan Wi-Fi</string>
+    <string name="label_deadzone_beep">Nada Indikator Sinyal</string>
+    <string name="permission_banner_title">Izin Lokasi Diperlukan</string>
+    <string name="permission_banner_desc">Android mewajibkan izin Lokasi dan GPS aktif agar aplikasi dapat membaca nama Wi-Fi serta memindai jaringan di sekitar.</string>
+</resources>
